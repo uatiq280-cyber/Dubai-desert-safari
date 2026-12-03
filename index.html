@@ -2036,7 +2036,7 @@
                       setUnlocked(true);
                       setPinErr("");
                     } else {
-                      setPinErr("Incorrect PIN (Default: 2026)");
+                      setPinErr("Incorrect PIN (Default: R74600)");
                     }
                   }}
                   className="max-w-sm mx-auto py-10 text-center space-y-4"
@@ -2045,7 +2045,7 @@
                     Enter Admin PIN
                   </h3>
                   <p className="text-xs text-gray-400">
-                    Default PIN: <strong className="text-gold-300">2026</strong>
+                    Default PIN: <strong className="text-gold-300">R74600</strong>
                   </p>
                   <input
                     type="password"
@@ -2338,16 +2338,6 @@
               <p>© {new Date().getFullYear()} Dubai Evening Desert Safari. All rights reserved.</p>
               <div className="flex items-center gap-4">
                 <span>{CONTACT_INFO.location} • 24/7 Reservations</span>
-                <button
-                  type="button"
-                  onClick={onOpenAdmin}
-                  className="text-gold-300 underline underline-offset-4 font-semibold"
-                >
-                  Admin Panel
-                </button>
-              </div>
-            </div>
-          </div>
         </footer>
       );
     }
