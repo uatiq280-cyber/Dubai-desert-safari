@@ -4,28 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dubai Evening Desert Safari | Packages from AED 35</title>
-  <meta
-    name="description"
-    content="Enjoy an unforgettable Dubai Evening Desert Safari with thrilling dune bashing, camel riding, beautiful sunset views, live Belly Dance, Fire & Tanoura shows, and BBQ dinner. Packages from AED 35."
-  />
-  <meta
-    name="keywords"
-    content="Dubai Desert Safari, Evening Desert Safari Dubai, Desert Safari Packages, Dubai Safari Deals, Dune Bashing Dubai, BBQ Dinner Desert Safari, Camel Ride Dubai"
-  />
-  <meta property="og:title" content="Dubai Evening Desert Safari | Packages from AED 35" />
-  <meta
-    property="og:description"
-    content="Experience the magic of Dubai Desert Safari! Dune bashing, camel rides, live shows, and BBQ dinner. 24/7 reservations."
-  />
-  <meta property="og:type" content="website" />
-
+  <meta name="description" content="Enjoy an unforgettable Dubai Evening Desert Safari with thrilling dune bashing, camel riding, beautiful sunset views, live entertainment and delicious BBQ dinner." />
+  <meta name="keywords" content="Dubai Desert Safari, Evening Desert Safari Dubai, Desert Safari Packages, Dubai Safari Deals, Dune Bashing Dubai, BBQ Dinner Desert Safari, Camel Ride Dubai" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -34,1136 +17,676 @@
           colors: {
             obsidian: "#090706",
             charcoal: "#14100D",
-            gold: {
-              300: "#F8DF91",
-              400: "#E8C15A",
-              500: "#D4AF37",
-              600: "#B38A1F",
-            },
-            sunset: {
-              400: "#FB923C",
-              500: "#E86F1C",
-              600: "#C2530E",
-            },
+            gold: { 300: "#F8DF91", 400: "#E8C15A", 500: "#D4AF37", 600: "#B38A1F" },
+            sunset: { 400: "#FB923C", 500: "#E86F1C", 600: "#C2530E" },
           },
           fontFamily: {
             display: ['"Cinzel"', "Georgia", "serif"],
             sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
           },
-          boxShadow: {
-            gold: "0 12px 38px -10px rgba(212, 175, 55, 0.38)",
-          },
+          boxShadow: { gold: "0 12px 38px -10px rgba(212, 175, 55, 0.38)" },
         },
       },
     };
   </script>
-
   <style>
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 88px;
-    }
-    body {
-      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
-      background-color: #090706;
-      color: #ffffff;
-      overflow-x: hidden;
-    }
-    .gold-gradient-text {
-      background: linear-gradient(135deg, #f8df91 0%, #d4af37 45%, #e86f1c 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    @keyframes kenBurnsSlow {
-      0% { transform: scale(1) translate3d(0, 0, 0); }
-      50% { transform: scale(1.1) translate3d(-1.5%, -1%, 0); }
-      100% { transform: scale(1) translate3d(0, 0, 0); }
-    }
-    .animate-ken-burns {
-      animation: kenBurnsSlow 14s ease-in-out infinite;
-    }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    .animate-float-slow {
-      animation: floatSlow 4s ease-in-out infinite;
-    }
-    ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #090706; }
-    ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #d4af37, #e86f1c);
-      border-radius: 9999px;
-    }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; background: #090706; color: #fff; overflow-x: hidden; }
+    .gold-gradient-text { background: linear-gradient(135deg, #f8df91 0%, #d4af37 45%, #e86f1c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    @keyframes kenBurnsSlow { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.09); } }
+    .animate-ken-burns { animation: kenBurnsSlow 14s ease-in-out infinite; }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .animate-float-slow { animation: floatSlow 4s ease-in-out infinite; }
   </style>
-
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 </head>
-<body class="bg-obsidian text-white antialiased selection:bg-gold-500 selection:text-obsidian">
-  <div id="root"></div>
+<body class="bg-obsidian text-white antialiased">
 
-  <script type="text/babel">
-    const { useState, useEffect } = React;
+  <!-- HEADER -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 bg-obsidian/90 backdrop-blur-lg border-b border-gold-500/20">
+    <div class="hidden lg:block border-b border-white/10 bg-obsidian text-xs">
+      <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between text-gray-300">
+        <div class="flex items-center gap-6">
+          <span>📍 Dubai, UAE</span>
+          <span>🕒 Reservations: 24/7</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="tel:+971544226100" class="text-gold-300 hover:text-white font-semibold">📞 Call: +971544226100</a>
+          <a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold">💬 WhatsApp: +971544226100</a>
+        </div>
+      </div>
+    </div>
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-sunset-500 flex items-center justify-center text-obsidian font-display font-extrabold text-base shadow-gold">DS</span>
+        <div class="leading-tight">
+          <span class="block font-display text-sm sm:text-base font-bold tracking-wider gold-gradient-text">DUBAI SAFARI</span>
+          <span class="block text-[10px] uppercase tracking-[0.2em] text-gray-300">Evening Desert Tours</span>
+        </div>
+      </a>
+      <ul class="hidden xl:flex items-center gap-1 text-sm font-medium">
+        <li><a href="#home" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">Home</a></li>
+        <li><a href="#about" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">About Us</a></li>
+        <li><a href="#packages" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">Safari Packages &amp; Prices</a></li>
+        <li><a href="#activities" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">Desert Safari Activities</a></li>
+        <li><a href="#gallery" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">Photo Gallery</a></li>
+        <li><a href="#reviews" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">Customer Reviews</a></li>
+        <li><a href="#contact" class="px-3 py-2 rounded-lg text-gray-200 hover:text-gold-300">Contact Us</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-3 shrink-0">
+        <a href="tel:+971544226100" class="px-3.5 py-2 rounded-full border border-gold-500/40 text-gold-300 text-xs font-bold">+971544226100</a>
+        <a href="https://wa.me/971544226100?text=Hello%2C%20I%20am%20interested%20in%20booking%20Dubai%20Evening%20Desert%20Safari.%20Please%20share%20available%20packages%20and%20details." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-xs tracking-wider shadow-gold">BOOK NOW</a>
+      </div>
+      <button id="mobile-menu-btn" type="button" aria-label="Menu" class="xl:hidden px-3 py-2 rounded-lg border border-gold-500/35 text-gold-300 font-bold text-lg">☰</button>
+    </nav>
+    <div id="mobile-menu" class="hidden xl:hidden bg-charcoal border-t border-gold-500/20 px-4 py-4 space-y-1.5 text-sm font-semibold">
+      <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">Home</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">About Us</a>
+      <a href="#packages" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">Safari Packages &amp; Prices</a>
+      <a href="#activities" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">Desert Safari Activities</a>
+      <a href="#gallery" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">Photo Gallery</a>
+      <a href="#reviews" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">Customer Reviews</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">Contact Us</a>
+    </div>
+  </header>
 
-    // ==================== CONFIG & DATA ====================
-    const ADMIN_PIN = "R74600"; // <-- Commit karne se pehle apna secret PIN likhein
+  <!-- HERO -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden">
+    <video id="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1920&q=80" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none';document.getElementById('hero-fallback-img').classList.remove('hidden');">
+      <source src="./videos/dune-bashing.mp4" type="video/mp4" />
+    </video>
+    <img id="hero-fallback-img" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1920&q=80" alt="Dubai Desert Safari Sunset" class="hidden absolute inset-0 w-full h-full object-cover animate-ken-burns" />
+    <div class="absolute inset-0 bg-gradient-to-b from-obsidian/85 via-obsidian/65 to-obsidian"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 text-center">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-black/55 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-semibold uppercase mb-6">
+        <span>Dubai, UAE</span><span class="text-sunset-400">•</span><span>Packages From AED 35</span><span class="text-sunset-400">•</span><span>24/7 Reservations</span>
+      </div>
+      <h1 class="font-display text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-wide leading-tight mb-5">
+        <span class="gold-gradient-text">🏜️ DUBAI EVENING DESERT SAFARI 🏜️</span>
+      </h1>
+      <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-5">Experience the Magic of Dubai Desert Safari!</h2>
+      <p class="max-w-3xl mx-auto text-base sm:text-lg text-gray-200 leading-relaxed mb-9">
+        Enjoy an unforgettable desert adventure with thrilling dune bashing, camel riding, beautiful sunset views, live entertainment and delicious BBQ dinner.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+        <a href="https://wa.me/971544226100?text=Hello%2C%20I%20am%20interested%20in%20booking%20Dubai%20Evening%20Desert%20Safari.%20Please%20share%20available%20packages%20and%20details." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-gold-400 via-gold-500 to-sunset-500 text-obsidian font-extrabold text-base tracking-wider shadow-gold hover:scale-[1.03] transition-transform">BOOK NOW</a>
+        <a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base tracking-wider shadow-lg hover:scale-[1.03] transition-transform">CHAT ON WHATSAPP</a>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5 mb-10 text-sm">
+        <a href="#videos" class="text-white hover:text-gold-300 font-semibold">▶ Watch Safari, Shows &amp; BBQ Videos</a>
+        <span class="hidden sm:inline text-white/25">|</span>
+        <a href="tel:+971544226100" class="text-gold-300 hover:text-white font-semibold">📞 Call 24/7: <span class="underline font-bold">+971544226100</span></a>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto text-xs sm:text-sm">
+        <span class="px-4 py-2 rounded-full bg-charcoal/85 border border-gold-500/25">✅ No Hidden Charges</span>
+        <span class="px-4 py-2 rounded-full bg-charcoal/85 border border-gold-500/25">✅ 24/7 Reservations</span>
+        <span class="px-4 py-2 rounded-full bg-charcoal/85 border border-gold-500/25">✅ Affordable Packages</span>
+        <span class="px-4 py-2 rounded-full bg-charcoal/85 border border-gold-500/25">✅ Family Friendly</span>
+        <span class="px-4 py-2 rounded-full bg-charcoal/85 border border-gold-500/25">✅ Professional Desert Safari Experience</span>
+      </div>
+    </div>
+  </section>
 
-    const CONTACT_INFO = {
-      location: "Dubai, UAE",
-      whatsappDisplay: "+971544226100",
-      whatsappDirectUrl: "https://wa.me/971544226100",
-      bookNowMessage:
-        "Hello, I am interested in booking Dubai Evening Desert Safari. Please share available packages and details.",
-      phoneDisplay: "+971544226100",
-      phoneHref: "tel:+971544226100",
-      reservations: "24/7",
-    };
+  <!-- ABOUT -->
+  <section id="about" class="py-20 sm:py-24 bg-charcoal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="relative">
+        <div class="rounded-3xl overflow-hidden border border-gold-500/30 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" alt="Dubai Desert Tour" loading="lazy" class="w-full h-[380px] sm:h-[450px] object-cover" />
+        </div>
+        <div class="hidden sm:block absolute -bottom-6 -right-6 w-64 rounded-2xl overflow-hidden border-2 border-gold-400 shadow-2xl bg-obsidian">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="BBQ Dinner" loading="lazy" class="w-full h-36 object-cover" />
+          <div class="p-3 bg-obsidian text-center">
+            <p class="text-xs font-bold text-gold-300 uppercase">Live Shows &amp; BBQ Dinner</p>
+            <p class="text-[11px] text-gray-300">Veg &amp; Non-Veg Buffet Included</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">About Us</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-5">Premium <span class="gold-gradient-text">Dubai Evening</span> Desert Safari Tours</h2>
+        <p class="text-gray-300 leading-relaxed mb-4">Operating from Dubai, UAE, we bring tourists, families, and groups an authentic evening desert safari packed with adventure, traditional hospitality, and live entertainment.</p>
+        <p class="text-gray-300 leading-relaxed mb-7">Enjoy 4x4 Land Cruiser dune bashing, sunset photo stops, camel rides, sand boarding, Belly Dance, Fire Show, Tanoura Show, and a freshly grilled BBQ buffet dinner with zero hidden charges.</p>
+        <a href="https://wa.me/971544226100?text=Hello%2C%20I%20am%20interested%20in%20booking%20Dubai%20Evening%20Desert%20Safari.%20Please%20share%20available%20packages%20and%20details." target="_blank" rel="noopener noreferrer" class="inline-flex px-8 py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm shadow-gold">BOOK NOW</a>
+      </div>
+    </div>
+  </section>
 
-    const getBookNowUrl = () =>
-      `${CONTACT_INFO.whatsappDirectUrl}?text=${encodeURIComponent(
-        CONTACT_INFO.bookNowMessage
-      )}`;
+  <!-- PACKAGES -->
+  <section id="packages" class="py-20 sm:py-24 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">Safari Packages &amp; Prices</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Choose Your <span class="gold-gradient-text">Desert Safari</span> Package</h2>
+        <p class="text-gray-300 text-base">Clear, affordable pricing with no hidden charges. Book instantly via WhatsApp or phone 24/7.</p>
+      </div>
+      <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch"></div>
+    </div>
+  </section>
 
-    const NAV_LINKS = [
-      { label: "Home", href: "#home" },
-      { label: "About Us", href: "#about" },
-      { label: "Safari Packages & Prices", href: "#packages" },
-      { label: "Desert Safari Activities", href: "#activities" },
-      { label: "Photo Gallery", href: "#gallery" },
-      { label: "Customer Reviews", href: "#reviews" },
-      { label: "Contact Us", href: "#contact" },
-    ];
+  <!-- TIMELINE -->
+  <section class="py-16 bg-charcoal border-y border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-2">Evening Itinerary</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">What to Expect on Your <span class="gold-gradient-text">Desert Safari</span></h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl p-6 bg-obsidian border border-gold-500/20"><span class="font-display text-4xl font-extrabold gold-gradient-text block mb-3">01</span><h3 class="font-display text-lg font-bold mb-2">4x4 Dune Bashing &amp; Sunset</h3><p class="text-sm text-gray-300">Thrilling 4x4 Land Cruiser dune bashing and golden sunset photography.</p></div>
+        <div class="rounded-2xl p-6 bg-obsidian border border-gold-500/20"><span class="font-display text-4xl font-extrabold gold-gradient-text block mb-3">02</span><h3 class="font-display text-lg font-bold mb-2">Camel Ride &amp; Camp</h3><p class="text-sm text-gray-300">Short camel ride, sand boarding, Arabic costume photos, henna &amp; refreshments.</p></div>
+        <div class="rounded-2xl p-6 bg-obsidian border border-gold-500/20"><span class="font-display text-4xl font-extrabold gold-gradient-text block mb-3">03</span><h3 class="font-display text-lg font-bold mb-2">Fire, Tanoura &amp; Belly Dance</h3><p class="text-sm text-gray-300">Live Belly Dance, spinning Tanoura folk dance, and thrilling Fire Shows.</p></div>
+        <div class="rounded-2xl p-6 bg-obsidian border border-gold-500/20"><span class="font-display text-4xl font-extrabold gold-gradient-text block mb-3">04</span><h3 class="font-display text-lg font-bold mb-2">BBQ Buffet Dinner</h3><p class="text-sm text-gray-300">Freshly grilled BBQ buffet dinner with vegetarian and non-vegetarian dishes.</p></div>
+      </div>
+    </div>
+  </section>
 
-    const DESERT_HERO_BG =
-      "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1920&q=80";
+  <!-- ACTIVITIES (ALL 11 INCLUSIONS) -->
+  <section id="activities" class="py-20 sm:py-24 bg-gradient-to-b from-obsidian via-charcoal to-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">Desert Safari Activities</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Everything <span class="gold-gradient-text">Included</span> in Your Safari</h2>
+      </div>
+      <div id="activities-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- VIDEOS & GALLERY -->
+  <section id="gallery" class="py-20 sm:py-24 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-20">
+      <div id="videos">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">Safari Video Highlights</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Watch <span class="gold-gradient-text">Live Shows, BBQ</span> &amp; Dune Bashing</h2>
+          <p class="text-gray-300 text-base">Click any video to watch in full screen with sound.</p>
+        </div>
+        <div id="videos-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+
+      <div>
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">Photo Gallery</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Desert Safari, <span class="gold-gradient-text">Shows</span> &amp; BBQ Photos</h2>
+        </div>
+        <div id="gallery-filters" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 sm:py-24 bg-charcoal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">Customer Reviews</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Guest <span class="gold-gradient-text">Feedback</span> &amp; Reviews</h2>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <form id="review-form" class="lg:col-span-5 rounded-3xl p-6 sm:p-8 bg-obsidian border border-gold-500/25 space-y-4">
+          <h3 class="font-display text-xl font-bold">Submit Your Review</h3>
+          <input id="rev-name" type="text" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm" />
+          <select id="rev-pkg" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm"></select>
+          <select id="rev-rating" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm">
+            <option value="5">★★★★★ (5/5)</option>
+            <option value="4">★★★★☆ (4/5)</option>
+            <option value="3">★★★☆☆ (3/5)</option>
+            <option value="2">★★☆☆☆ (2/5)</option>
+            <option value="1">★☆☆☆☆ (1/5)</option>
+          </select>
+          <textarea id="rev-comment" rows="4" required placeholder="Share your experience..." class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm"></textarea>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm">Post Review</button>
+          <p id="rev-notice" class="hidden text-xs text-emerald-400 text-center font-semibold">Thank you! Your review has been posted.</p>
+        </form>
+        <div id="reviews-list" class="lg:col-span-7"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 sm:py-24 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 block mb-3">Contact Us</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white">24/7 <span class="gold-gradient-text">Reservations</span> &amp; Support</h2>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5 rounded-3xl p-7 sm:p-8 bg-charcoal border border-gold-500/25 space-y-5 flex flex-col justify-between">
+          <div class="space-y-4">
+            <h3 class="font-display text-2xl font-bold">Contact Details</h3>
+            <p class="text-sm"><span class="block text-xs text-gray-400 uppercase">Business Location</span><strong class="text-base">📍 Dubai, UAE</strong></p>
+            <p class="text-sm"><span class="block text-xs text-gray-400 uppercase">WhatsApp</span><a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" class="text-base font-bold text-emerald-400">💬 +971544226100</a></p>
+            <p class="text-sm"><span class="block text-xs text-gray-400 uppercase">Phone</span><a href="tel:+971544226100" class="text-base font-bold text-gold-300">📞 +971544226100</a></p>
+            <p class="text-sm"><span class="block text-xs text-gray-400 uppercase">Reservations</span><strong class="text-base">🕒 24/7</strong></p>
+          </div>
+          <div class="space-y-3 pt-4 border-t border-white/10">
+            <a href="https://wa.me/971544226100?text=Hello%2C%20I%20am%20interested%20in%20booking%20Dubai%20Evening%20Desert%20Safari.%20Please%20share%20available%20packages%20and%20details." target="_blank" rel="noopener noreferrer" class="block text-center py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm">BOOK NOW</a>
+            <a href="tel:+971544226100" class="block text-center py-3 rounded-full border border-gold-500/40 text-gold-300 font-bold text-sm">Call +971544226100</a>
+          </div>
+        </div>
+        <form id="inquiry-form" class="lg:col-span-7 rounded-3xl p-7 sm:p-8 bg-charcoal border border-gold-500/25 space-y-4">
+          <h3 class="font-display text-2xl font-bold">Quick Reservation Inquiry</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input id="inq-name" type="text" required placeholder="Your Name" class="px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm" />
+            <input id="inq-guests" type="number" min="1" max="50" value="2" required class="px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <select id="inq-pkg" class="px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm"></select>
+            <input id="inq-date" type="date" class="px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm" />
+          </div>
+          <textarea id="inq-notes" rows="3" placeholder="Pickup location in Dubai or notes..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm"></textarea>
+          <button type="submit" class="w-full py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm">Send Booking Request on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (NO ADMIN LINK SHOWN) -->
+  <footer class="bg-charcoal border-t border-gold-500/20 pt-14 pb-24 sm:pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10 text-sm text-gray-300">
+        <div>
+          <h3 class="font-display text-lg font-bold gold-gradient-text mb-3">DUBAI EVENING DESERT SAFARI</h3>
+          <p class="mb-4">4x4 dune bashing, camel riding, sunset views, live entertainment shows &amp; BBQ dinner in Dubai, UAE.</p>
+          <a href="https://wa.me/971544226100?text=Hello%2C%20I%20am%20interested%20in%20booking%20Dubai%20Evening%20Desert%20Safari.%20Please%20share%20available%20packages%20and%20details." target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-xs">BOOK NOW</a>
+        </div>
+        <div>
+          <h4 class="font-display font-bold uppercase text-gold-300 mb-3">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#home" class="hover:text-gold-300">Home</a></li>
+            <li><a href="#about" class="hover:text-gold-300">About Us</a></li>
+            <li><a href="#packages" class="hover:text-gold-300">Safari Packages &amp; Prices</a></li>
+            <li><a href="#activities" class="hover:text-gold-300">Desert Safari Activities</a></li>
+            <li><a href="#gallery" class="hover:text-gold-300">Photo Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-gold-300">Customer Reviews</a></li>
+            <li><a href="#contact" class="hover:text-gold-300">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold uppercase text-gold-300 mb-3">Safari Packages</h4>
+          <ul id="footer-packages" class="space-y-2"></ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold uppercase text-gold-300 mb-3">Contact Info</h4>
+          <ul class="space-y-2">
+            <li>📍 Dubai, UAE</li>
+            <li><a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" class="text-emerald-400">💬 WhatsApp: +971544226100</a></li>
+            <li><a href="tel:+971544226100" class="text-gold-300">📞 Phone: +971544226100</a></li>
+            <li>🕒 Reservations: 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-7 flex flex-col sm:flex-row justify-between gap-3 text-xs text-gray-400">
+        <p>© 2026 Dubai Evening Desert Safari. All rights reserved.</p>
+        <span>Dubai, UAE • 24/7 Reservations</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP & MOBILE BAR -->
+  <a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-20 sm:bottom-6 right-5 z-40 flex items-center gap-2 px-4 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white font-bold shadow-2xl animate-float-slow">
+    <span>💬</span><span class="hidden sm:inline text-sm">Chat on WhatsApp</span>
+  </a>
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-obsidian/95 border-t border-gold-500/25 px-3 py-2.5 grid grid-cols-2 gap-2.5">
+    <a href="tel:+971544226100" class="text-center py-2.5 rounded-full border border-gold-500/40 text-gold-300 font-bold text-xs">📞 Call Now</a>
+    <a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full bg-emerald-600 text-white font-bold text-xs">💬 WhatsApp</a>
+  </div>
+
+  <!-- MODALS CONTAINER -->
+  <div id="modal-overlay" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4"></div>
+
+  <script>
+    // ==================== SECRET OWNER CONFIG ====================
+    const ADMIN_PIN = "2026"; // <-- Apna secret passcode yahan change karein
+    const BOOK_NOW_URL = "https://wa.me/971544226100?text=" + encodeURIComponent("Hello, I am interested in booking Dubai Evening Desert Safari. Please share available packages and details.");
+    const PKG_KEY = "dubai_safari_packages_v3";
+    const REV_KEY = "dubai_safari_reviews_v3";
 
     const DEFAULT_PACKAGES = [
       {
-        id: "pickup-dropoff",
-        name: "With Pickup & Drop-off",
-        price: "AED 79",
-        unit: "/ Person",
-        badge: "Most Popular",
-        highlighted: true,
-        image:
-          "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1000&q=80",
-        summary:
-          "Convenient pickup and drop-off with 4x4 Land Cruiser dune bashing, sunset photo stop, camel ride, live shows, and BBQ buffet dinner.",
-        highlights: [
-          "Pickup & drop-off included",
-          "Dune bashing in 4x4 Land Cruisers",
-          "Short camel ride & sand boarding",
-          "Sunset photo opportunity",
-          "Belly Dance, Fire & Tanoura shows",
-          "BBQ buffet dinner (Veg & Non-Veg)",
-        ],
-        detailedSchedule: [
-          "Afternoon pickup & transfer to the Dubai desert",
-          "Dune bashing in 4x4 Land Cruisers across golden dunes",
-          "Scenic sunset photo stop on high dunes",
-          "Short camel ride, sand boarding & camp welcome",
-          "Arabic costume photos, henna for ladies & unlimited drinks",
-          "Belly Dance, Fire Show & Tanoura Show",
-          "BBQ Buffet Dinner (Vegetarian & Non-Vegetarian) & drop-off",
-        ],
+        id: "pickup-dropoff", name: "With Pickup & Drop-off", price: "AED 79", unit: "/ Person", badge: "Most Popular", highlighted: true,
+        image: "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1000&q=80",
+        summary: "Convenient pickup and drop-off with 4x4 Land Cruiser dune bashing, sunset photo stop, camel ride, live shows, and BBQ buffet dinner.",
+        highlights: ["Pickup & drop-off included", "Dune bashing in 4x4 Land Cruisers", "Short camel ride & sand boarding", "Sunset photo opportunity", "Belly Dance, Fire & Tanoura shows", "BBQ buffet dinner (Veg & Non-Veg)"],
+        detailedSchedule: ["Afternoon pickup & transfer to Dubai desert", "4x4 Land Cruiser dune bashing", "Sunset photo stop", "Camel ride & sand boarding", "Belly Dance, Fire & Tanoura shows", "BBQ Buffet Dinner & drop-off"]
       },
       {
-        id: "self-drive",
-        name: "Self Drive",
-        price: "AED 35",
-        unit: "/ Person",
-        badge: "Best Value",
-        highlighted: false,
-        image:
-          "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=1000&q=80",
-        summary:
-          "Drive directly to our desert camp meeting point and enjoy the full evening entertainment, camel ride, refreshments, and BBQ dinner.",
-        highlights: [
-          "Direct arrival at desert meeting point",
-          "Full desert camp access",
-          "Short camel ride & sand boarding",
-          "Arabic costume pictures & henna for ladies",
-          "Unlimited water, soft drinks, tea & coffee",
-          "BBQ buffet dinner (Veg & Non-Veg)",
-        ],
-        detailedSchedule: [
-          "Arrive at the desert camp meeting point in your own vehicle",
-          "Warm welcome with unlimited water, soft drinks, tea & coffee",
-          "Short camel ride & sand boarding near the camp",
-          "Arabic costume pictures & henna painting for ladies",
-          "Watch live Belly Dance, Fire Show & Tanoura Show",
-          "Enjoy BBQ Buffet Dinner (Vegetarian & Non-Vegetarian)",
-          "Mosque & separate washroom facilities available throughout",
-        ],
+        id: "self-drive", name: "Self Drive", price: "AED 35", unit: "/ Person", badge: "Best Value", highlighted: false,
+        image: "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=1000&q=80",
+        summary: "Drive directly to our desert camp meeting point and enjoy the full evening entertainment, camel ride, refreshments, and BBQ dinner.",
+        highlights: ["Direct arrival at desert meeting point", "Full desert camp access", "Short camel ride & sand boarding", "Arabic costume pictures & henna for ladies", "Unlimited water, soft drinks, tea & coffee", "BBQ buffet dinner (Veg & Non-Veg)"],
+        detailedSchedule: ["Arrive at desert meeting point", "Unlimited water, soft drinks, tea & coffee", "Camel ride, sand boarding & Arabic costume photos", "Live Belly Dance, Fire & Tanoura shows", "BBQ Buffet Dinner (Veg & Non-Veg)"]
       },
       {
-        id: "private-pick-drop",
-        name: "Private Pick & Drop",
-        price: "AED 499",
-        unit: "Private Vehicle",
-        badge: "Private 4x4",
-        highlighted: false,
-        image:
-          "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80",
-        summary:
-          "Exclusive private 4x4 pickup and drop-off for your family or group with personalized desert dune bashing, camp shows, and BBQ dinner.",
-        highlights: [
-          "Private 4x4 pickup & drop-off",
-          "Dedicated dune bashing in 4x4 Land Cruiser",
-          "Private sunset photo stop",
-          "Short camel ride & sand boarding",
-          "Belly Dance, Fire & Tanoura shows",
-          "BBQ buffet dinner (Veg & Non-Veg)",
-        ],
-        detailedSchedule: [
-          "Private doorstep pickup in an air-conditioned 4x4 vehicle",
-          "Exclusive dune bashing session tailored for your group",
-          "Dedicated sunset photo opportunity on the dunes",
-          "Short camel ride, sand boarding & camp entry",
-          "Arabic costume photos, henna for ladies & unlimited refreshments",
-          "Live Belly Dance, Fire Show & Tanoura Show",
-          "BBQ Buffet Dinner & private drop-off back to your location",
-        ],
-      },
-    ];
-
-    const SPECIAL_FEATURES = [
-      "No Hidden Charges",
-      "24/7 Reservations",
-      "Affordable Packages",
-      "Family Friendly",
-      "Professional Desert Safari Experience",
-    ];
-
-    const SAFARI_TIMELINE = [
-      {
-        step: "01",
-        title: "4x4 Dune Bashing & Sunset",
-        description:
-          "Begin with thrilling 4x4 Land Cruiser dune bashing and stop at panoramic dunes for golden sunset photography.",
-      },
-      {
-        step: "02",
-        title: "Camel Ride & Arabian Camp",
-        description:
-          "Experience a short camel ride, sand boarding, Arabic costume photos, henna for ladies, and unlimited refreshments.",
-      },
-      {
-        step: "03",
-        title: "Live Fire, Tanoura & Belly Dance",
-        description:
-          "Sit back under the desert sky for live Belly Dance, spinning Tanoura folk dance, and thrilling Fire Shows.",
-      },
-      {
-        step: "04",
-        title: "Fresh BBQ Buffet Dinner",
-        description:
-          "Feast on a freshly grilled BBQ buffet dinner with both vegetarian and non-vegetarian dishes before return drop-off.",
-      },
+        id: "private-pick-drop", name: "Private Pick & Drop", price: "AED 499", unit: "Private Vehicle", badge: "Private 4x4", highlighted: false,
+        image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80",
+        summary: "Exclusive private 4x4 pickup and drop-off for your family or group with personalized desert dune bashing, camp shows, and BBQ dinner.",
+        highlights: ["Private 4x4 pickup & drop-off", "Dedicated dune bashing in 4x4 Land Cruiser", "Private sunset photo stop", "Short camel ride & sand boarding", "Belly Dance, Fire & Tanoura shows", "BBQ buffet dinner (Veg & Non-Veg)"],
+        detailedSchedule: ["Private doorstep 4x4 pickup", "Exclusive dune bashing & sunset photo stop", "Camel ride, sand boarding & camp entry", "Belly Dance, Fire & Tanoura shows", "BBQ Buffet Dinner & private drop-off"]
+      }
     ];
 
     const ACTIVITIES = [
-      {
-        emoji: "🚙",
-        title: "Dune Bashing in 4x4 Land Cruisers",
-        description:
-          "Thrilling ride over sweeping golden sand dunes in powerful, air-conditioned 4x4 Land Cruisers.",
-        image:
-          "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "💃",
-        title: "Belly Dance Show",
-        description:
-          "Captivating live belly dance performance on the open-air desert camp stage.",
-        image:
-          "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "🔥",
-        title: "Fire Show",
-        description:
-          "High-energy fire spinning and glowing flame stunts lighting up the desert evening.",
-        image:
-          "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "✨",
-        title: "Tanoura Show",
-        description:
-          "Traditional spinning Tanoura dance with vibrant illuminated skirts and music.",
-        image:
-          "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "🐪",
-        title: "Short Camel Ride",
-        description:
-          "Enjoy an authentic short camel ride across the soft desert sands.",
-        image:
-          "https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "🏄",
-        title: "Sand Boarding",
-        description:
-          "Slide down smooth golden dune slopes on a sandboard—fun for all ages.",
-        image:
-          "https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "🌄",
-        title: "Sunset Photo Opportunity",
-        description:
-          "Capture unforgettable desert sunset views atop high golden dunes.",
-        image:
-          "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "📸",
-        title: "Arabic Costume Pictures & Henna for Ladies",
-        description:
-          "Pose in traditional Arabic attire and enjoy beautiful henna art for ladies.",
-        image:
-          "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "☕",
-        title: "Unlimited Water, Soft Drinks, Tea & Coffee",
-        description:
-          "Complimentary unlimited chilled water, soft drinks, tea, and Arabic coffee.",
-        image:
-          "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "🍴",
-        title: "BBQ Buffet Dinner (Vegetarian & Non-Vegetarian)",
-        description:
-          "Freshly prepared open-grill BBQ buffet dinner with vegetarian and non-vegetarian options.",
-        image:
-          "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        emoji: "🕌",
-        title: "Mosque & Separate Washroom Facilities",
-        description:
-          "Clean separate washrooms for ladies and gents plus prayer mosque facilities on site.",
-        image:
-          "https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80",
-      },
+      { emoji: "🚙", title: "Dune Bashing in 4x4 Land Cruisers", desc: "Thrilling ride over golden dunes in air-conditioned 4x4 Land Cruisers.", img: "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "💃", title: "Belly Dance Show", desc: "Live belly dance performance under the desert night sky.", img: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "🔥", title: "Fire Show", desc: "Thrilling live fire spinning and choreographed flame stunts.", img: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "✨", title: "Tanoura Show", desc: "Mesmerizing spinning Tanoura folk dance with colorful lights.", img: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "🐪", title: "Short Camel Ride", desc: "Authentic short camel ride across the soft golden desert sands.", img: "https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "🏄", title: "Sand Boarding", desc: "Glide down smooth desert dune slopes on a sandboard.", img: "https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "🌄", title: "Sunset Photo Opportunity", desc: "Stop atop high dunes for breathtaking desert sunset photographs.", img: "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "📸", title: "Arabic Costume Pictures & Henna for Ladies", desc: "Traditional Arabic costume portraits and henna painting for ladies.", img: "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "☕", title: "Unlimited Water, Soft Drinks, Tea & Coffee", desc: "Complimentary unlimited chilled water, soft drinks, tea & coffee.", img: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "🍴", title: "BBQ Buffet Dinner (Vegetarian & Non-Vegetarian)", desc: "Fresh open-grill BBQ buffet dinner with Veg & Non-Veg dishes.", img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" },
+      { emoji: "🕌", title: "Mosque & Separate Washroom Facilities", desc: "Clean separate washrooms and mosque prayer facilities on site.", img: "https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80" }
     ];
 
-    const VIDEO_REELS = [
-      {
-        id: "video-dune",
-        tag: "Adventure Reel",
-        title: "4x4 Dune Bashing & Sunset Views",
-        subtitle: "Land Cruiser action across Dubai's golden dunes",
-        duration: "0:45",
-        videoSrc: "./videos/dune-bashing.mp4",
-        poster:
-          "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1200&q=80",
-        highlights: ["4x4 Land Cruisers", "Golden Sunset Stop", "Sand Boarding"],
-      },
-      {
-        id: "video-shows",
-        tag: "Live Stage Shows",
-        title: "Belly Dance, Fire Show & Tanoura Show",
-        subtitle: "Mesmerizing live entertainment at the desert camp",
-        duration: "1:10",
-        videoSrc: "./videos/live-shows.mp4",
-        poster:
-          "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80",
-        highlights: ["Fire Show", "Tanoura Show", "Belly Dance Performance"],
-      },
-      {
-        id: "video-bbq",
-        tag: "Dining & Camp",
-        title: "Live BBQ Buffet Dinner & Refreshments",
-        subtitle: "Freshly grilled Veg & Non-Veg BBQ dinner under the stars",
-        duration: "0:55",
-        videoSrc: "./videos/bbq-dinner.mp4",
-        poster:
-          "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80",
-        highlights: ["Live BBQ Grill", "Veg & Non-Veg Buffet", "Tea, Coffee & Soft Drinks"],
-      },
-      {
-        id: "video-camel-quad",
-        tag: "Desert Rides",
-        title: "Camel Riding & Quad Biking Experience",
-        subtitle: "Traditional camel rides and exciting quad bike trails",
-        duration: "0:50",
-        videoSrc: "./videos/camel-quad.mp4",
-        poster:
-          "https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=1200&q=80",
-        highlights: ["Short Camel Ride", "Quad Biking", "Arabic Costume Photos"],
-      },
+    const VIDEOS = [
+      { id: "v1", tag: "Adventure Reel", title: "4x4 Dune Bashing & Sunset Views", sub: "Land Cruiser action across Dubai's golden dunes", src: "./videos/dune-bashing.mp4", poster: "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1200&q=80" },
+      { id: "v2", tag: "Live Stage Shows", title: "Belly Dance, Fire Show & Tanoura Show", sub: "Mesmerizing live entertainment at the desert camp", src: "./videos/live-shows.mp4", poster: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80" },
+      { id: "v3", tag: "Dining & Camp", title: "Live BBQ Buffet Dinner & Refreshments", sub: "Freshly grilled Veg & Non-Veg BBQ dinner under the stars", src: "./videos/bbq-dinner.mp4", poster: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" },
+      { id: "v4", tag: "Desert Rides", title: "Camel Riding & Quad Biking Experience", sub: "Traditional camel rides and exciting quad bike trails", src: "./videos/camel-quad.mp4", poster: "https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=1200&q=80" }
     ];
 
-    const GALLERY_ITEMS = [
-      {
-        id: 1,
-        title: "4x4 Land Cruiser Dune Bashing",
-        category: "Dune Bashing & Quad Bike",
-        image:
-          "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 2,
-        title: "Quad Biking on Desert Dunes",
-        category: "Dune Bashing & Quad Bike",
-        image:
-          "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 3,
-        title: "Camel Riding in Dubai Desert",
-        category: "Camel & Sunset",
-        image:
-          "https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 4,
-        title: "Golden Sunset in Desert",
-        category: "Camel & Sunset",
-        image:
-          "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 5,
-        title: "Belly Dance & Tanoura Shows",
-        category: "Live Shows",
-        image:
-          "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 6,
-        title: "Live Fire Show Performance",
-        category: "Live Shows",
-        image:
-          "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 7,
-        title: "Belly Dance Evening Stage",
-        category: "Live Shows",
-        image:
-          "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 8,
-        title: "Live BBQ Buffet Dinner",
-        category: "BBQ Dinner",
-        image:
-          "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 9,
-        title: "Open-Fire Arabic BBQ Grill",
-        category: "BBQ Dinner",
-        image:
-          "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 10,
-        title: "Sand Boarding on Golden Dunes",
-        category: "Camel & Sunset",
-        image:
-          "https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 11,
-        title: "Arabic Tea, Coffee & Camp Hospitality",
-        category: "BBQ Dinner",
-        image:
-          "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=80",
-      },
-      {
-        id: 12,
-        title: "Red Gold Dunes Panorama",
-        category: "Camel & Sunset",
-        image:
-          "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1200&q=80",
-      },
+    const GALLERY = [
+      { title: "4x4 Land Cruiser Dune Bashing", cat: "Dune & Quad", img: "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Quad Biking on Desert Dunes", cat: "Dune & Quad", img: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Camel Riding in Dubai Desert", cat: "Camel & Sunset", img: "https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Golden Sunset in Desert", cat: "Camel & Sunset", img: "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Belly Dance & Tanoura Shows", cat: "Live Shows", img: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Live Fire Show Performance", cat: "Live Shows", img: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Live BBQ Buffet Dinner", cat: "BBQ Dinner", img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" },
+      { title: "Sand Boarding & Golden Dunes", cat: "Camel & Sunset", img: "https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?auto=format&fit=crop&w=1200&q=80" }
     ];
 
-    const FALLBACK_IMAGE =
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2314100D'/%3E%3Cstop offset='55%25' stop-color='%236B3B12'/%3E%3Cstop offset='100%25' stop-color='%23D4AF37'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23g)'/%3E%3Cpath d='M0 440 Q220 350 430 430 T800 410 L800 600 L0 600 Z' fill='%23090706' opacity='0.88'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8DF91' font-family='Georgia, serif' font-size='26'%3EDubai Evening Desert Safari%3C/text%3E%3C/svg%3E";
+    function getPackages() {
+      try {
+        const s = JSON.parse(localStorage.getItem(PKG_KEY));
+        if (Array.isArray(s) && s.length) return s;
+      } catch {}
+      return DEFAULT_PACKAGES;
+    }
 
-    // ==================== INLINE SVG ICONS ====================
-    const Icon = ({ children, className = "w-5 h-5" }) => (
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className={className}
-      >
-        {children}
-      </svg>
-    );
+    function savePackages(list) {
+      try { localStorage.setItem(PKG_KEY, JSON.stringify(list)); } catch {}
+      renderPackages();
+    }
 
-    const PhoneIcon = ({ className }) => (
-      <Icon className={className}>
-        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-      </Icon>
-    );
+    const modal = document.getElementById("modal-overlay");
+    function closeModal() { modal.classList.add("hidden"); modal.innerHTML = ""; }
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+    window.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
 
-    const WhatsAppIcon = ({ className }) => (
-      <Icon className={className}>
-        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-      </Icon>
-    );
+    // Mobile nav toggle
+    document.getElementById("mobile-menu-btn").onclick = () => document.getElementById("mobile-menu").classList.toggle("hidden");
+    document.querySelectorAll(".mobile-nav-link").forEach((a) => a.onclick = () => document.getElementById("mobile-menu").classList.add("hidden"));
 
-    const MenuIcon = ({ className }) => (
-      <Icon className={className}>
-        <line x1="4" y1="6" x2="20" y2="6" />
-        <line x1="4" y1="12" x2="20" y2="12" />
-        <line x1="4" y1="18" x2="20" y2="18" />
-      </Icon>
-    );
-
-    const XIcon = ({ className }) => (
-      <Icon className={className}>
-        <line x1="18" y1="6" x2="6" y2="18" />
-        <line x1="6" y1="6" x2="18" y2="18" />
-      </Icon>
-    );
-
-    const CheckIcon = ({ className }) => (
-      <Icon className={className}>
-        <polyline points="20 6 9 17 4 12" />
-      </Icon>
-    );
-
-    const PlayIcon = ({ className }) => (
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={className}>
-        <polygon points="5 3 19 12 5 21 5 3" />
-      </svg>
-    );
-
-    const StarIcon = ({ className, filled }) => (
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 24 24"
-        fill={filled ? "currentColor" : "none"}
-        stroke="currentColor"
-        strokeWidth="2"
-        className={className}
-      >
-        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-      </svg>
-    );
-
-    // ==================== NAVBAR ====================
-    function Navbar() {
-      const [mobileOpen, setMobileOpen] = useState(false);
-      const [scrolled, setScrolled] = useState(false);
-      const [activeHash, setActiveHash] = useState("#home");
-
-      useEffect(() => {
-        const onScroll = () => {
-          setScrolled(window.scrollY > 36);
-          const sections = NAV_LINKS.map((item) => item.href.replace("#", ""));
-          for (let i = sections.length - 1; i >= 0; i--) {
-            const el = document.getElementById(sections[i]);
-            if (el && el.getBoundingClientRect().top <= 145) {
-              setActiveHash(`#${sections[i]}`);
-              break;
-            }
-          }
-        };
-        window.addEventListener("scroll", onScroll, { passive: true });
-        return () => window.removeEventListener("scroll", onScroll);
-      }, []);
-
-      const handleLinkClick = (href) => {
-        setActiveHash(href);
-        setMobileOpen(false);
-      };
-
-      return (
-        <header
-          className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-            scrolled
-              ? "bg-obsidian/95 backdrop-blur-lg border-b border-gold-500/25 shadow-xl shadow-black/50"
-              : "bg-gradient-to-b from-obsidian/95 via-obsidian/70 to-transparent"
-          }`}
-        >
-          <div className="hidden lg:block border-b border-white/10 bg-obsidian/90 text-xs">
-            <div className="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between text-gray-300">
-              <div className="flex items-center gap-6">
-                <span>📍 {CONTACT_INFO.location}</span>
-                <span>🕒 Reservations: {CONTACT_INFO.reservations}</span>
-              </div>
-              <div className="flex items-center gap-6">
-                <a
-                  href={CONTACT_INFO.phoneHref}
-                  className="inline-flex items-center gap-1.5 text-gold-300 hover:text-white transition-colors font-semibold"
-                >
-                  <PhoneIcon className="w-3.5 h-3.5" />
-                  Call: {CONTACT_INFO.phoneDisplay}
-                </a>
-                <a
-                  href={CONTACT_INFO.whatsappDirectUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors font-semibold"
-                >
-                  <WhatsAppIcon className="w-3.5 h-3.5" />
-                  WhatsApp: {CONTACT_INFO.whatsappDisplay}
-                </a>
-              </div>
+    // Render Packages
+    function renderPackages() {
+      const pkgs = getPackages();
+      document.getElementById("packages-grid").innerHTML = pkgs.map((p, idx) => `
+        <article class="flex flex-col justify-between rounded-3xl overflow-hidden ${p.highlighted ? "bg-gradient-to-b from-charcoal via-[#1e150e] to-obsidian border-2 border-gold-400 shadow-gold" : "bg-charcoal border border-gold-500/25"}">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-obsidian">
+              <img src="${p.image}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-black/35"></div>
+              <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full text-xs font-bold uppercase ${p.highlighted ? "bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian" : "bg-obsidian/85 text-gold-300 border border-gold-500/40"}">${p.badge}</span>
             </div>
-          </div>
-
-          <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
-            <a
-              href="#home"
-              onClick={() => handleLinkClick("#home")}
-              className="flex items-center gap-2.5 shrink-0"
-            >
-              <span className="w-10 h-10 rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-sunset-500 flex items-center justify-center text-obsidian font-display font-extrabold text-base shadow-gold">
-                DS
-              </span>
-              <div className="leading-tight">
-                <span className="block font-display text-sm sm:text-base font-bold tracking-wider gold-gradient-text">
-                  DUBAI SAFARI
-                </span>
-                <span className="block text-[10px] uppercase tracking-[0.2em] text-gray-300">
-                  Evening Desert Tours
-                </span>
+            <div class="p-7 pb-0">
+              <h3 class="font-display text-2xl font-bold mb-3">${p.name}</h3>
+              <div class="flex items-baseline gap-2 mb-4 pb-4 border-b border-white/10">
+                <span class="font-display text-4xl font-extrabold gold-gradient-text">${p.price}</span>
+                <span class="text-sm text-gray-300">${p.unit}</span>
               </div>
-            </a>
-
-            <ul className="hidden xl:flex items-center gap-1">
-              {NAV_LINKS.map((link) => {
-                const active = activeHash === link.href;
-                return (
-                  <li key={link.href}>
-                    <a
-                      href={link.href}
-                      onClick={() => handleLinkClick(link.href)}
-                      className={`px-3 py-2 rounded-lg text-sm font-medium transition-all ${
-                        active
-                          ? "text-gold-300 bg-gold-500/15 border border-gold-500/25"
-                          : "text-gray-200 hover:text-gold-300 hover:bg-white/5"
-                      }`}
-                    >
-                      {link.label}
-                    </a>
-                  </li>
-                );
-              })}
-            </ul>
-
-            <div className="hidden md:flex items-center gap-3 shrink-0">
-              <a
-                href={CONTACT_INFO.phoneHref}
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-xs font-bold"
-              >
-                <PhoneIcon className="w-3.5 h-3.5" />
-                <span>{CONTACT_INFO.phoneDisplay}</span>
-              </a>
-              <a
-                href={getBookNowUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-400 via-gold-500 to-sunset-500 text-obsidian font-extrabold text-xs tracking-wider shadow-gold hover:scale-[1.03] transition-transform"
-              >
-                BOOK NOW
-              </a>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setMobileOpen((p) => !p)}
-              aria-label="Toggle Menu"
-              className="xl:hidden p-2 rounded-lg border border-gold-500/35 text-gold-300"
-            >
-              {mobileOpen ? <XIcon className="w-6 h-6" /> : <MenuIcon className="w-6 h-6" />}
-            </button>
-          </nav>
-
-          {mobileOpen && (
-            <div className="xl:hidden bg-charcoal/98 backdrop-blur-xl border-t border-gold-500/20 px-4 py-5 space-y-2 shadow-2xl">
-              <ul className="space-y-1">
-                {NAV_LINKS.map((link) => (
-                  <li key={link.href}>
-                    <a
-                      href={link.href}
-                      onClick={() => handleLinkClick(link.href)}
-                      className={`block px-4 py-3 rounded-xl text-sm font-semibold ${
-                        activeHash === link.href
-                          ? "bg-gold-500/15 text-gold-300 border border-gold-500/30"
-                          : "text-gray-200 hover:bg-white/5 hover:text-gold-300"
-                      }`}
-                    >
-                      {link.label}
-                    </a>
-                  </li>
-                ))}
+              <p class="text-sm text-gray-300 mb-5">${p.summary}</p>
+              <ul class="space-y-2 mb-6 text-sm text-gray-100">
+                ${(p.highlights || []).map((h) => `<li>✅ ${h}</li>`).join("")}
               </ul>
-              <div className="pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <a
-                  href={CONTACT_INFO.phoneHref}
-                  className="flex items-center justify-center gap-2 py-3 rounded-xl border border-gold-500/40 text-gold-300 font-bold text-sm"
-                >
-                  <PhoneIcon className="w-4 h-4" />
-                  Call {CONTACT_INFO.phoneDisplay}
-                </a>
-                <a
-                  href={getBookNowUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm"
-                >
-                  <WhatsAppIcon className="w-4 h-4" />
-                  BOOK NOW
-                </a>
-              </div>
             </div>
-          )}
-        </header>
-      );
+          </div>
+          <div class="p-7 pt-0 space-y-2.5">
+            <div class="grid grid-cols-2 gap-2.5">
+              <button type="button" onclick="openPkgDetail(${idx})" class="py-3 px-3 rounded-full border border-gold-500/40 text-gold-300 font-bold text-xs">VIEW DETAIL</button>
+              <a href="${BOOK_NOW_URL}" target="_blank" rel="noopener noreferrer" class="text-center py-3 px-3 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-xs">BOOK NOW</a>
+            </div>
+            <a href="tel:+971544226100" class="block text-center text-xs text-gray-300 hover:text-gold-300 font-semibold">📞 Call +971544226100</a>
+          </div>
+        </article>
+      `).join("");
+
+      const opts = pkgs.map((p) => `<option value="${p.name} (${p.price})">${p.name} — ${p.price} ${p.unit}</option>`).join("");
+      document.getElementById("rev-pkg").innerHTML = opts;
+      document.getElementById("inq-pkg").innerHTML = opts;
+      document.getElementById("footer-packages").innerHTML = pkgs.map((p) => `<li class="flex justify-between"><span>${p.name}</span><strong class="text-gold-300">${p.price}</strong></li>`).join("");
     }
 
-    // ==================== HERO ====================
-    function Hero() {
-      const [videoError, setVideoError] = useState(false);
+    window.openPkgDetail = function(idx) {
+      const p = getPackages()[idx];
+      if (!p) return;
+      modal.innerHTML = `
+        <div class="max-w-xl w-full rounded-3xl bg-charcoal border border-gold-500/40 overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+          <div class="relative h-44 shrink-0">
+            <img src="${p.image}" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal to-transparent"></div>
+            <button onclick="closeModal()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/70 text-white font-bold">✕</button>
+            <div class="absolute bottom-3 left-6 right-6 flex justify-between items-end">
+              <div><span class="text-xs text-gold-300 font-bold uppercase">${p.badge}</span><h3 class="font-display text-2xl font-bold">${p.name}</h3></div>
+              <span class="font-display text-2xl font-extrabold gold-gradient-text">${p.price}</span>
+            </div>
+          </div>
+          <div class="p-6 overflow-y-auto space-y-4">
+            <p class="text-sm text-gray-300">${p.summary}</p>
+            <ol class="space-y-2 text-sm text-gray-100 list-decimal pl-5">${(p.detailedSchedule || []).map((s) => `<li>${s}</li>`).join("")}</ol>
+            <a href="${BOOK_NOW_URL}" target="_blank" rel="noopener noreferrer" class="block text-center py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm">BOOK NOW ON WHATSAPP</a>
+          </div>
+        </div>`;
+      modal.classList.remove("hidden");
+    };
 
-      return (
-        <section
-          id="home"
-          className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden"
-        >
-          {!videoError && (
-            <video
-              autoPlay
-              muted
-              loop
-              playsInline
-              poster={DESERT_HERO_BG}
-              onError={() => setVideoError(true)}
-              className="absolute inset-0 w-full h-full object-cover"
-            >
-              <source src="./videos/dune-bashing.mp4" type="video/mp4" />
+    // Render Activities
+    document.getElementById("activities-grid").innerHTML = ACTIVITIES.map((a) => `
+      <div class="rounded-2xl overflow-hidden bg-charcoal border border-gold-500/20">
+        <div class="relative h-44 overflow-hidden bg-obsidian">
+          <img src="${a.img}" alt="${a.title}" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-obsidian/85 border border-gold-500/40 flex items-center justify-center text-xl">${a.emoji}</span>
+        </div>
+        <div class="p-5"><h3 class="font-display text-base font-bold text-gold-300 mb-1.5">${a.title}</h3><p class="text-sm text-gray-300">${a.desc}</p></div>
+      </div>
+    `).join("");
+
+    // Render Videos
+    document.getElementById("videos-grid").innerHTML = VIDEOS.map((v, i) => `
+      <article class="rounded-3xl overflow-hidden bg-charcoal border border-gold-500/25">
+        <button type="button" onclick="openVideo(${i})" class="relative h-56 w-full block overflow-hidden bg-obsidian text-left">
+          <video autoplay muted loop playsinline poster="${v.poster}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');">
+            <source src="${v.src}" type="video/mp4" />
+          </video>
+          <img src="${v.poster}" alt="${v.title}" class="hidden w-full h-full object-cover animate-ken-burns" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-black/30"></div>
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-obsidian/80 border border-gold-500/40 text-[11px] font-bold text-gold-300">${v.tag}</span>
+          <span class="absolute inset-0 flex items-center justify-center"><span class="w-14 h-14 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian flex items-center justify-center font-bold text-lg shadow-gold">▶</span></span>
+          <h3 class="absolute bottom-3 left-4 right-4 font-display text-lg font-bold">${v.title}</h3>
+        </button>
+        <p class="p-4 text-sm text-gray-300">${v.sub}</p>
+      </article>
+    `).join("");
+
+    window.openVideo = function(i) {
+      const v = VIDEOS[i];
+      modal.innerHTML = `
+        <div class="max-w-4xl w-full rounded-3xl overflow-hidden bg-charcoal border border-gold-500/40">
+          <div class="px-5 py-3.5 border-b border-white/10 flex justify-between items-center">
+            <h3 class="font-display font-bold">${v.title}</h3>
+            <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-white/10 font-bold">✕</button>
+          </div>
+          <div class="aspect-video bg-black relative">
+            <video controls autoplay playsinline poster="${v.poster}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');">
+              <source src="${v.src}" type="video/mp4" />
             </video>
-          )}
-
-          {videoError && (
-            <img
-              src={DESERT_HERO_BG}
-              alt="Dubai golden sunset desert safari dunes"
-              onError={(e) => { e.currentTarget.src = FALLBACK_IMAGE; }}
-              className="absolute inset-0 w-full h-full object-cover animate-ken-burns"
-            />
-          )}
-
-          <div className="absolute inset-0 bg-gradient-to-b from-obsidian/85 via-obsidian/65 to-obsidian" />
-          <div className="absolute inset-0 bg-gradient-to-r from-obsidian/80 via-transparent to-sunset-600/20" />
-
-          <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 text-center">
-            <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-black/55 border border-gold-500/40 backdrop-blur-md text-gold-300 text-xs sm:text-sm font-semibold tracking-wider uppercase mb-6">
-              <span>Dubai, UAE</span>
-              <span className="text-sunset-400">•</span>
-              <span>Packages From AED 35</span>
-              <span className="text-sunset-400">•</span>
-              <span>24/7 Reservations</span>
-            </div>
-
-            <h1 className="font-display text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-wide leading-tight mb-5 drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)]">
-              <span className="gold-gradient-text">
-                🏜️ DUBAI EVENING DESERT SAFARI 🏜️
-              </span>
-            </h1>
-
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-5">
-              Experience the Magic of Dubai Desert Safari!
-            </h2>
-
-            <p className="max-w-3xl mx-auto text-base sm:text-lg text-gray-200 leading-relaxed mb-9">
-              Enjoy an unforgettable desert adventure with thrilling dune bashing,
-              camel riding, beautiful sunset views, live entertainment and delicious
-              BBQ dinner.
-            </p>
-
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
-              <a
-                href={getBookNowUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-gold-400 via-gold-500 to-sunset-500 text-obsidian font-extrabold text-base tracking-wider shadow-gold hover:scale-[1.03] transition-transform"
-              >
-                BOOK NOW
-              </a>
-
-              <a
-                href={CONTACT_INFO.whatsappDirectUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base tracking-wider shadow-lg hover:scale-[1.03] transition-transform"
-              >
-                <WhatsAppIcon className="w-5 h-5" />
-                CHAT ON WHATSAPP
-              </a>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-6 mb-10 text-sm">
-              <a
-                href="#videos"
-                className="inline-flex items-center gap-2 text-white hover:text-gold-300 font-semibold transition-colors"
-              >
-                <span className="w-8 h-8 rounded-full bg-gold-500/20 border border-gold-400 flex items-center justify-center text-gold-300">
-                  <PlayIcon className="w-3.5 h-3.5" />
-                </span>
-                Watch Safari, Shows &amp; BBQ Videos
-              </a>
-              <span className="hidden sm:inline text-white/25">|</span>
-              <a
-                href={CONTACT_INFO.phoneHref}
-                className="inline-flex items-center gap-2 text-gold-300 hover:text-white font-semibold"
-              >
-                <PhoneIcon className="w-4 h-4 text-sunset-400" />
-                Call 24/7:{" "}
-                <span className="underline underline-offset-4 font-bold">
-                  {CONTACT_INFO.phoneDisplay}
-                </span>
-              </a>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto">
-              {SPECIAL_FEATURES.map((feature) => (
-                <div
-                  key={feature}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-charcoal/85 border border-gold-500/25 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-100"
-                >
-                  <span>✅</span>
-                  <span>{feature}</span>
-                </div>
-              ))}
-            </div>
+            <img src="${v.poster}" class="hidden w-full h-full object-cover animate-ken-burns" />
           </div>
-        </section>
-      );
+          <div class="p-4 bg-obsidian flex justify-between items-center">
+            <span class="text-xs text-gray-300">${v.sub}</span>
+            <a href="${BOOK_NOW_URL}" target="_blank" rel="noopener noreferrer" class="px-5 py-2 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-xs">BOOK NOW</a>
+          </div>
+        </div>`;
+      modal.classList.remove("hidden");
+    };
+
+    // Render Gallery + Filter
+    let activeCat = "All";
+    const cats = ["All", "Dune & Quad", "Camel & Sunset", "Live Shows", "BBQ Dinner"];
+    function renderGallery() {
+      document.getElementById("gallery-filters").innerHTML = cats.map((c) => `
+        <button type="button" onclick="activeCat='${c}';renderGallery();" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold ${activeCat === c ? "bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian" : "bg-charcoal text-gray-300 border border-white/10"}">${c}</button>
+      `).join("");
+      const items = activeCat === "All" ? GALLERY : GALLERY.filter((g) => g.cat === activeCat);
+      document.getElementById("gallery-grid").innerHTML = items.map((g, i) => `
+        <button type="button" onclick="openPhoto('${g.img}','${g.title}','${g.cat}')" class="relative h-60 rounded-2xl overflow-hidden border border-gold-500/20 bg-charcoal text-left">
+          <img src="${g.img}" alt="${g.title}" loading="lazy" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-3 left-3 right-3"><span class="text-[11px] text-gold-300 font-semibold uppercase block">${g.cat}</span><strong class="text-sm">${g.title}</strong></div>
+        </button>
+      `).join("");
+    }
+    window.openPhoto = function(img, title, cat) {
+      modal.innerHTML = `<div class="max-w-3xl w-full text-center"><img src="${img}" class="w-full max-h-[78vh] object-contain rounded-2xl border border-gold-500/30 mx-auto" /><p class="text-xs text-gold-300 mt-3 uppercase">${cat}</p><h3 class="font-bold text-lg">${title}</h3><button onclick="closeModal()" class="mt-3 px-5 py-2 rounded-full bg-white/15 text-xs font-bold">Close</button></div>`;
+      modal.classList.remove("hidden");
+    };
+
+    // Reviews
+    function renderReviews() {
+      let list = [];
+      try { list = JSON.parse(localStorage.getItem(REV_KEY)) || []; } catch {}
+      const box = document.getElementById("reviews-list");
+      if (!list.length) {
+        box.innerHTML = `<div class="rounded-3xl p-8 bg-obsidian/75 border border-dashed border-gold-500/30 text-center"><h3 class="font-display text-xl font-bold mb-2">Share Your Desert Safari Experience</h3><p class="text-sm text-gray-300 mb-5">Submitted guest reviews appear here.</p><a href="https://wa.me/971544226100" target="_blank" rel="noopener noreferrer" class="inline-block px-6 py-3 rounded-full bg-emerald-600 text-white text-sm font-bold">Send Feedback on WhatsApp</a></div>`;
+        return;
+      }
+      box.innerHTML = `<div class="space-y-4">${list.map((r) => `<article class="rounded-2xl p-5 bg-obsidian border border-gold-500/20"><div class="flex justify-between mb-2"><div><strong class="text-white">${r.name}</strong><span class="block text-xs text-gold-300">${r.pkg}</span></div><span class="text-gold-400 text-sm">${"★".repeat(r.rating)}</span></div><p class="text-sm text-gray-200">${r.comment}</p></article>`).join("")}</div>`;
     }
 
-    // ==================== ABOUT SECTION ====================
-    function AboutSection() {
-      return (
-        <section id="about" className="py-20 sm:py-24 bg-charcoal">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="relative">
-              <div className="rounded-3xl overflow-hidden border border-gold-500/30 shadow-2xl">
-                <img
-                  src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80"
-                  alt="Dubai desert safari experience"
-                  loading="lazy"
-                  onError={(e) => { e.currentTarget.src = FALLBACK_IMAGE; }}
-                  className="w-full h-[380px] sm:h-[460px] object-cover hover:scale-105 transition-transform duration-700"
-                />
-              </div>
-              <div className="hidden sm:block absolute -bottom-6 -right-6 w-64 rounded-2xl overflow-hidden border-2 border-gold-400 shadow-2xl bg-obsidian">
-                <img
-                  src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80"
-                  alt="BBQ buffet dinner"
-                  loading="lazy"
-                  onError={(e) => { e.currentTarget.src = FALLBACK_IMAGE; }}
-                  className="w-full h-36 object-cover"
-                />
-                <div className="p-3.5 bg-obsidian/95 text-center">
-                  <p className="text-xs font-bold text-gold-300 uppercase tracking-wider">
-                    Live Shows &amp; BBQ Dinner
-                  </p>
-                  <p className="text-[11px] text-gray-300">
-                    Veg &amp; Non-Veg Buffet Included
-                  </p>
-                </div>
-              </div>
-            </div>
+    document.getElementById("review-form").onsubmit = function(e) {
+      e.preventDefault();
+      let list = [];
+      try { list = JSON.parse(localStorage.getItem(REV_KEY)) || []; } catch {}
+      list.unshift({
+        name: document.getElementById("rev-name").value.trim(),
+        pkg: document.getElementById("rev-pkg").value,
+        rating: Number(document.getElementById("rev-rating").value),
+        comment: document.getElementById("rev-comment").value.trim()
+      });
+      try { localStorage.setItem(REV_KEY, JSON.stringify(list)); } catch {}
+      this.reset();
+      document.getElementById("rev-notice").classList.remove("hidden");
+      setTimeout(() => document.getElementById("rev-notice").classList.add("hidden"), 3500);
+      renderReviews();
+    };
 
-            <div>
-              <span className="inline-block text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 mb-3">
-                About Us
-              </span>
-              <h2 className="font-display text-3xl sm:text-4xl font-bold text-white leading-tight mb-5">
-                Premium <span className="gold-gradient-text">Dubai Evening</span>{" "}
-                Desert Safari Tours
-              </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
-                Operating from {CONTACT_INFO.location}, we bring tourists, families,
-                and groups an authentic evening desert safari packed with adventure,
-                traditional hospitality, and live entertainment.
-              </p>
-              <p className="text-gray-300 leading-relaxed mb-7">
-                From thrilling 4x4 Land Cruiser dune bashing and golden sunset views
-                to camel rides, sand boarding, Belly Dance, Fire Show, Tanoura Show,
-                and a freshly prepared BBQ buffet dinner, every package offers
-                transparent pricing with no hidden charges.
-              </p>
+    document.getElementById("inquiry-form").onsubmit = function(e) {
+      e.preventDefault();
+      const msg = [
+        "Hello, I am interested in booking Dubai Evening Desert Safari.",
+        "Name: " + document.getElementById("inq-name").value.trim(),
+        "Package: " + document.getElementById("inq-pkg").value,
+        "Guests: " + document.getElementById("inq-guests").value,
+        document.getElementById("inq-date").value ? "Date: " + document.getElementById("inq-date").value : null,
+        document.getElementById("inq-notes").value.trim() ? "Notes: " + document.getElementById("inq-notes").value.trim() : null
+      ].filter(Boolean).join("\n");
+      window.open("https://wa.me/971544226100?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+    };
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
-                {SPECIAL_FEATURES.map((feature) => (
-                  <div
-                    key={feature}
-                    className="flex items-center gap-2.5 p-3 rounded-xl bg-obsidian/75 border border-gold-500/20"
-                  >
-                    <CheckIcon className="w-5 h-5 text-gold-400 shrink-0" />
-                    <span className="text-sm font-medium text-gray-100">{feature}</span>
-                  </div>
-                ))}
-              </div>
-
-              <a
-                href={getBookNowUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm tracking-wide shadow-gold hover:scale-[1.03] transition-transform"
-              >
-                BOOK NOW
-              </a>
-            </div>
+    // ==================== HIDDEN ADMIN (#admin OR Ctrl+Shift+A) ====================
+    function openAdminLogin() {
+      modal.innerHTML = `
+        <form onsubmit="checkAdminPin(event)" class="max-w-sm w-full rounded-3xl p-7 bg-charcoal border border-gold-500/40 text-center space-y-4">
+          <h3 class="font-display text-xl font-bold">Enter Passcode</h3>
+          <input id="admin-pin-input" type="password" placeholder="Passcode" autofocus class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-center tracking-widest" />
+          <p id="admin-pin-err" class="hidden text-xs text-red-400">Incorrect passcode.</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="closeModal()" class="flex-1 py-3 rounded-full border border-white/20 text-xs font-bold">Close</button>
+            <button type="submit" class="flex-1 py-3 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-xs">Unlock</button>
           </div>
-        </section>
-      );
+        </form>`;
+      modal.classList.remove("hidden");
     }
 
-    // ==================== PACKAGES SECTION ====================
-    function PackagesSection({ packages }) {
-      const [selectedPkg, setSelectedPkg] = useState(null);
+    window.checkAdminPin = function(e) {
+      e.preventDefault();
+      if (document.getElementById("admin-pin-input").value === ADMIN_PIN) renderAdminPanel();
+      else document.getElementById("admin-pin-err").classList.remove("hidden");
+    };
 
-      useEffect(() => {
-        if (!selectedPkg) return;
-        const onKey = (e) => e.key === "Escape" && setSelectedPkg(null);
-        window.addEventListener("keydown", onKey);
-        return () => window.removeEventListener("keydown", onKey);
-      }, [selectedPkg]);
-
-      return (
-        <section id="packages" className="relative py-20 sm:py-24 bg-obsidian overflow-hidden">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6">
-            <div className="text-center max-w-2xl mx-auto mb-14">
-              <span className="inline-block text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 mb-3">
-                Safari Packages &amp; Prices
-              </span>
-              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">
-                Choose Your <span className="gold-gradient-text">Desert Safari</span>{" "}
-                Package
-              </h2>
-              <p className="text-gray-300 text-base">
-                Simple, honest pricing with no hidden charges. Inspect full package
-                details or book instantly on WhatsApp 24/7.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
-              {packages.map((pkg) => (
-                <article
-                  key={pkg.id}
-                  className={`group flex flex-col justify-between rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 ${
-                    pkg.highlighted
-                      ? "bg-gradient-to-b from-charcoal via-[#1e150e] to-obsidian border-2 border-gold-400 shadow-gold"
-                      : "bg-charcoal border border-gold-500/25 hover:border-gold-400/60"
-                  }`}
-                >
-                  <div>
-                    <div className="relative h-48 overflow-hidden bg-obsidian">
-                      <img
-                        src={pkg.image}
-                        alt={pkg.name}
-                        loading="lazy"
-                        onError={(e) => { e.currentTarget.src = FALLBACK_IMAGE; }}
-                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/25 to-black/40" />
-                      <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
-                        <span
-                          className={`px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${
-                            pkg.highlighted
-                              ? "bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian"
-                              : "bg-obsidian/85 text-gold-300 border border-gold-500/40"
-                          }`}
-                        >
-                          {pkg.badge}
-                        </span>
-                        <span className="px-2.5 py-1 rounded-full bg-obsidian/85 text-[11px] font-semibold text-emerald-400 border border-emerald-500/30">
-                          ✅ No Hidden Charges
-                        </span>
-                      </div>
-                    </div>
-
-                    <div className="p-7 pb-0">
-                      <h3 className="font-display text-2xl font-bold text-white mb-3">
-                        {pkg.name}
-                      </h3>
-                      <div className="flex items-baseline gap-2 mb-4 pb-5 border-b border-white/10">
-                        <span className="font-display text-4xl sm:text-5xl font-extrabold gold-gradient-text">
-                          {pkg.price}
-                        </span>
-                        <span className="text-sm font-medium text-gray-300">
-                          {pkg.unit}
-                        </span>
-                      </div>
-                      <p className="text-sm text-gray-300 leading-relaxed mb-5">
-                        {pkg.summary}
-                      </p>
-                      <ul className="space-y-2.5 mb-7">
-                        {(pkg.highlights || []).map((item) => (
-                          <li key={item} className="flex items-start gap-2.5 text-sm text-gray-100">
-                            <span className="mt-0.5 w-5 h-5 rounded-full bg-gold-500/15 border border-gold-500/40 flex items-center justify-center shrink-0">
-                              <CheckIcon className="w-3.5 h-3.5 text-gold-400" />
-                            </span>
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div className="p-7 pt-0 space-y-2.5">
-                    <div className="grid grid-cols-2 gap-2.5">
-                      <button
-                        type="button"
-                        onClick={() => setSelectedPkg(pkg)}
-                        className="inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-full border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 font-bold text-xs tracking-wide"
-                      >
-                        VIEW DETAIL
-                      </button>
-                      <a
-                        href={getBookNowUrl()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-full bg-gradient-to-r from-gold-400 via-gold-500 to-sunset-500 text-obsidian font-extrabold text-xs tracking-wider shadow-gold"
-                      >
-                        BOOK NOW
-                      </a>
-                    </div>
-                    <a
-                      href={CONTACT_INFO.phoneHref}
-                      className="w-full inline-flex items-center justify-center gap-1.5 py-2 text-xs font-semibold text-gray-300 hover:text-gold-300"
-                    >
-                      <PhoneIcon className="w-3.5 h-3.5" />
-                      Call {CONTACT_INFO.phoneDisplay}
-                    </a>
-                  </div>
-                </article>
-              ))}
+    function renderAdminPanel() {
+      const pkgs = getPackages();
+      modal.innerHTML = `
+        <div class="max-w-4xl w-full max-h-[90vh] rounded-3xl bg-charcoal border border-gold-500/40 overflow-hidden flex flex-col">
+          <div class="px-6 py-4 bg-obsidian border-b border-white/10 flex justify-between items-center">
+            <h3 class="font-display font-bold text-lg">Package Manager</h3>
+            <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-white/10 font-bold">✕</button>
+          </div>
+          <div class="p-5 overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-5">
+            <form onsubmit="addAdminPackage(event)" class="space-y-3 bg-obsidian p-4 rounded-2xl border border-white/10">
+              <h4 class="font-bold text-gold-300">Add New Package</h4>
+              <input id="adm-name" required placeholder="Package Name (e.g. VIP Safari)" class="w-full px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-sm" />
+              <div class="grid grid-cols-2 gap-2">
+                <input id="adm-price" required value="AED " placeholder="AED 149" class="px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-sm" />
+                <input id="adm-unit" value="/ Person" placeholder="/ Person" class="px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-sm" />
+              </div>
+              <input id="adm-badge" value="Special Offer" placeholder="Badge" class="w-full px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-sm" />
+              <input id="adm-img" value="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1000&q=80" placeholder="Image URL" class="w-full px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-xs" />
+              <textarea id="adm-sum" rows="2" placeholder="Short description" class="w-full px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-sm"></textarea>
+              <textarea id="adm-high" rows="3" class="w-full px-3 py-2 rounded-xl bg-charcoal border border-white/15 text-xs">4x4 Land Cruiser dune bashing&#10;Camel ride &amp; live shows&#10;BBQ buffet dinner</textarea>
+              <button type="submit" class="w-full py-3 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-xs">Add Package</button>
+            </form>
+            <div class="space-y-3">
+              <div class="flex justify-between items-center">
+                <h4 class="font-bold">Active Packages (${pkgs.length})</h4>
+                <button onclick="navigator.clipboard.writeText('const DEFAULT_PACKAGES = ' + JSON.stringify(getPackages(), null, 2) + ';');this.textContent='Copied!';" class="px-3 py-1.5 rounded-full bg-emerald-600 text-xs font-bold">Copy Code</button>
+              </div>
+              ${pkgs.map((p, i) => `
+                <div class="p-3 rounded-xl bg-obsidian border border-gold-500/20 flex justify-between items-center gap-2">
+                  <div><strong class="text-sm block">${p.name}</strong><span class="text-xs text-gold-300">${p.price} ${p.unit}</span></div>
+                  <button onclick="deleteAdminPkg(${i})" class="px-2.5 py-1 rounded bg-red-500/20 text-red-400 text-xs font-bold">Delete</button>
+                </div>`).join("")}
+              <button onclick="localStorage.removeItem('${PKG_KEY}');renderPackages();renderAdminPanel();" class="w-full py-2 rounded-full border border-white/20 text-xs text-gray-300">Reset Default Packages</button>
             </div>
           </div>
-
-          {selectedPkg && (
-            <div
-              className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4"
-              onClick={() => setSelectedPkg(null)}
-            >
-              <div
-                className="relative max-w-2xl w-full rounded-3xl bg-charcoal border border-gold-500/40 overflow-hidden shadow-2xl max-h-[90vh] flex flex-col"
-                onClick={(e) => e.stopPropagation()}
-              >
-                <div className="relative h-48 shrink-0">
-                  <img
-                    src={selectedPkg.image}
-                    alt={selectedPkg.name}
-                    onError={(e) => { e.currentTarget.src = FALLBACK_IMAGE; }}
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/40 to-transparent" />
-                  <button
-                    type="button"
-                    onClick={() => setSelectedPkg(null)}
-                    className="absolute top-4 right-4 p-2 rounded-full bg-black/65 text-white"
-                  >
-                    <XIcon className="w-5 h-5" />
-                  </button>
-                  <div className="absolute bottom-4 left-6 right-6 flex flex-wrap items-end justify-between gap-2">
-                    <div>
-                      <span className="text-xs font-bold uppercase tracking-wider text-gold-300">
-                        {selectedPkg.badge}
-                      </span>
-                      <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
-                        {selectedPkg.name}
-                      </h3>
-                    </div>
-                    <div className="text-right">
-                      <span className="font-display text-2xl sm:text-3xl font-extrabold gold-gradient-text">
-                        {selectedPkg.price}
-                      </span>
-                      <span className="block text-xs text-gray-300">
-                        {selectedPkg.unit}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="p-6 sm:p-7 overflow-y-auto space-y-5">
-                  <p className="text-sm text-gray-300 leading-relaxed">
-                    {selectedPkg.summary}
-                  </p>
-                  <div>
-                    <h4 className="font-display text-sm font-bold uppercase tracking-wider text-gold-300 mb-3">
-                      Evening Tour Highlights &amp; Flow
-                    </h4>
-                    <ul className="space-y-2.5">
-                      {(selectedPkg.detailedSchedule || []).map((item, idx) => (
-                        <li key={item} className="flex items-start gap-3 text-sm text-gray-100">
-                          <span className="w-6 h-6 rounded-full bg-gold-500/15 border border-gold-500/40 text-gold-300 text-xs font-bold flex items-center justify-center shrink-0">
-                            {idx + 1}
-                          </span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row gap-3">
-                    <a
-                      href={getBookNowUrl()}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-gradient-to-r from-gold-400 to-sunset-500 text-obsidian font-extrabold text-sm tracking-wider"
-                    >
-                      <WhatsAppIcon className="w-4 h-4" />
-                      BOOK NOW ON WHATSAPP
-                    </a>
-                    <a
-                      href={CONTACT_INFO.phoneHref}
-                      className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full border border-gold-500/40 text-gold-300 font-bold text-sm"
-                    >
-                      <PhoneIcon className="w-4 h-4" />
-                      {CONTACT_INFO.phoneDisplay}
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-        </section>
-      );
+        </div>`;
     }
 
-    // ==================== JOURNEY TIMELINE ====================
-    function JourneyTimeline() {
-      return (
-        <section className="py-16 sm:py-20 bg-charcoal border-y border-gold-500/15">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6">
-            <div className="text-center max-w-2xl mx-auto mb-12">
-              <span className="inline-block text-xs font-bold uppercase tracking-[0.25em] text-sunset-400 mb-3">
-                Your Evening Itinerary
-              </span>
-              <h2 className="font-display text-2xl sm:text-4xl font-bold text-white">
-                What to Expect on Your{" "}
-                <span className="gold-gradient-text">Desert Safari</span>
-              </h2>
-            </div>
+    window.addAdminPackage = function(e) {
+      e.preventDefault();
+      const pkgs = getPackages();
+      pkgs.push({
+        id: "pkg-" + Date.now(),
+        name: document.getElementById("adm-name").value.trim(),
+        price: document.getElementById("adm-price").value.trim(),
+        unit: document.getElementById("adm-unit").value.trim() || "/ Person",
+        badge: document.getElementById("adm-badge").value.trim() || "Safari",
+        highlighted: false,
+        image: document.getElementById("adm-img").value.trim(),
+        summary: document.getElementById("adm-sum").value.trim() || "Dubai Evening Desert Safari package.",
+        highlights: document.getElementById("adm-high").value.split("\n").map((s) => s.trim()).filter(Boolean),
+        detailedSchedule: ["Pickup & transfer", "4x4 dune bashing", "Live shows & BBQ dinner"]
+      });
+      savePackages(pkgs);
+      renderAdminPanel();
+    };
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {SAFARI_TIMELINE.map((item) => (
-                <div
-                  key={item.step}
-                  className="rounded-2xl p-6 bg-obsidian border border-gold-500/20 hover:border-gold-400/60 transition-colors"
-                >
-                  <span className="font-display text-4xl font-extrabold gold-gradient-text block mb-3">
+    window.deleteAdminPkg = function(i) {
+      const pkgs = getPackages();
+      if (pkgs.length <= 1) return;
+      pkgs.splice(i, 1);
+      savePackages(pkgs);
+      renderAdminPanel();
+    };
+
+    window.addEventListener("hashchange", () => { if (location.hash === "#admin") openAdminLogin(); });
+    window.addEventListener("keydown", (e) => { if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "a") { e.preventDefault(); openAdminLogin(); } });
+    if (location.hash === "#admin") openAdminLogin();
+
+    // Init
+    renderPackages();
+    renderGallery();
+    renderReviews();
+  </script>
+</body>
+      </html>
